@@ -1,8 +1,6 @@
 node_modules/
 dist/
 build/
-.env
-.env.local
 *.pyc
 __pycache__/
 *.egg-info/
@@ -10,10 +8,10 @@ __pycache__/
 .venv/
 venv/
 alembic/versions/*.pyc
-.vscode/
 *.log
 .DS_Store
 coverage/
 htmlcov/
 *.db
 *.sqlite3
+config.bat
