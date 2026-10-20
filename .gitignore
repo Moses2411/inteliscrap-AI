@@ -2,10 +2,7 @@ node_modules/
 dist/
 build/
 *.tsbuildinfo
-.env
-.env.local
 # Render env files for pasting into the dashboard — may hold real secrets.
-.env.*
 !.env.example
 render.*.env
 *.pyc
@@ -15,7 +12,6 @@ __pycache__/
 .venv/
 venv/
 alembic/versions/*.pyc
-.vscode/
 *.log
 .DS_Store
 coverage/
@@ -34,3 +30,4 @@ training/data/models/
 training/**/*.pth
 training/**/*.onnx
 training/reports/
+config.bat

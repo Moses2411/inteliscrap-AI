@@ -4,11 +4,11 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "prebuild": "node scripts/check-vision-model.mjs",
     "fetch-models": "node scripts/fetch-models.mjs",
     "momo:provision": "node scripts/momo-provision.mjs",
-    "build": "tsc -b && vite build",
+    "build": "node init && tsc -b && vite build",
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
